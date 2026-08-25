@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV Años – Said Noé</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #2b3a29;       /* Verde olivo profundo */
+            --bg-card: #354633;       /* Verde olivo ligeramente más claro para tarjetas */
+            --accent-beige: #e6d7c3;  /* Beige elegante */
+            --accent-warm: #c5a880;   /* Café claro / dorado suave */
+            --text-light: #f7f4ef;    /* Blanco marfil */
+            --text-muted: #d0c5b4;    /* Beige suave secundario */
+            --dark-coffee: #1c1510;   /* Café oscuro profundo */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .invitation-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--accent-warm);
+            border-radius: 20px;
+            max-width: 440px;
+            width: 100%;
+            padding: 45px 30px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+
+        .monogram {
+            font-family: 'Cinzel', serif;
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: var(--accent-beige);
+            letter-spacing: 5px;
+            margin-bottom: 5px;
+            border-bottom: 2px solid var(--accent-warm);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--accent-warm);
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .name {
+            font-family: 'Cinzel', serif;
+            font-size: 2.4rem;
+            color: var(--accent-beige);
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .date-badge {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            color: var(--accent-beige);
+            background: rgba(28, 21, 16, 0.4);
+            border: 1px solid var(--accent-warm);
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+        }
+
+        .section-box {
+            background-color: rgba(28, 21, 16, 0.35);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 3px solid var(--accent-warm);
+            border-right: 3px solid var(--accent-warm);
+            text-align: left;
+        }
+
+        .section-box h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            color: var(--accent-beige);
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .section-box p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .family-list {
+            font-size: 0.85rem;
+            line-height: 1.6;
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        .family-list strong {
+            color: var(--accent-beige);
+            display: block;
+            margin-top: 6px;
+            font-family: 'Cinzel', serif;
+            font-size: 0.9rem;
+        }
+
+        .gift-note {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+            text-align: center;
+            margin-top: 5px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            background-color: var(--accent-beige);
+            color: var(--dark-coffee);
+            text-decoration: none;
+            padding: 13px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            margin-top: 10px;
+            transition: background 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-warm);
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            font-size: 0.8rem;
+            color: var(--accent-warm);
+            margin-top: 25px;
+            letter-spacing: 2px;
+            font-family: 'Cinzel', serif;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="invitation-card">
+        <div class="monogram">SN</div>
+        <div class="subtitle">Mis XV Años</div>
+        
+        <h1 class="name">Said Noé</h1>
+        
+        <div class="date-badge">29 DE MAYO · 2027</div>
+
+        <div class="section-box">
+            <h3>Con la bendición de mis padres</h3>
+            <div class="family-list">
+                <strong>Juan Carlos Ramirez Espinosa</strong>
+                <strong>Karina Raquel Vázquez Olvera</strong>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <h3>Y mis padrinos</h3>
+            <div class="family-list">
+                <strong>Gabriel Espinoza</strong>
+                <strong>Liliana Mireles</strong>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <h3>Ceremonia Religiosa</h3>
+            <p><strong>4:30 pm</strong><br>Parroquia de San Judas Tadeo<br>Bosque de Oyameles S/N, Bosques del Valle, Coacalco.</p>
+            <a href="https://maps.google.com/?q=Parroquia+de+San+Judas+Tadeo+Bosques+del+Valle+Coacalco" target="_blank" class="btn">Ver Iglesia (Mapa)</a>
+        </div>
+
+        <div class="section-box">
+            <h3>Recepción</h3>
+            <p>Salón Casa Blanca<br>Calle Zarzaparrillas 6-MZ 003, Villa de las Flores, 55710 San Francisco Coacalco, Méx.</p>
+            <a href="https://maps.google.com/?q=Salon+Casa+Blanca+Zarzaparrillas+Villa+de+las+Flores+Coacalco" target="_blank" class="btn">Ver Salón (Mapa)</a>
+        </div>
+
+        <div class="section-box">
+            <h3>Sugerencia de Regalo</h3>
+            <p class="gift-note">Si deseas tener un detalle conmigo, tu presencia es lo más importante. De obsequio, una aportación en efectivo será de gran ayuda.</p>
+        </div>
+
+        <a href="https://wa.me/524495385461?text=¡Hola!%20Confirmo%20mi%20asistencia%20a%20los%20XV%20de%20Said%20Noé.%20¡Allá nos vemos!" target="_blank" class="btn" style="background-color: #c5a880; color: #1c1510;">Confirmar Asistencia (WhatsApp)</a>
+
+        <div class="footer">
+            ¡Te esperamos!
+        </div>
+    </div>
+
+</body>
+</html>
